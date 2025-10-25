@@ -1,0 +1,5 @@
+model: gru
+hidden_size: 128
+layers: 2
+context_len: 64
+lambda_eta: 1.0
